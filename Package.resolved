@@ -1,0 +1,33 @@
+{
+  "originHash" : "a323fdebd7a252e6deb227bad9a4001f460d8851a23733a187c8c898914f9c59",
+  "pins" : [
+    {
+      "identity" : "swift-codec-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/arraypress/swift-codec-kit.git",
+      "state" : {
+        "revision" : "b4c090395538f4f6557eef9c3de08bcdb0db9a0e",
+        "version" : "0.1.0"
+      }
+    },
+    {
+      "identity" : "swift-fixture-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/arraypress/swift-fixture-kit.git",
+      "state" : {
+        "revision" : "aa33db7b74b3fae4d52d5d14a8f3fa60369dffe2",
+        "version" : "0.1.1"
+      }
+    },
+    {
+      "identity" : "swift-media-kit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/arraypress/swift-media-kit.git",
+      "state" : {
+        "revision" : "1c99141dfabdf3dd3792a12334eac291408024e7",
+        "version" : "0.1.0"
+      }
+    }
+  ],
+  "version" : 3
+}
