@@ -7,7 +7,7 @@
 //  A look-ahead brickwall limiter on the TRUE peak, linked across channels.
 //
 //  Why not Apple's: AUPeakLimiter (what paul-stretch's effects wrap) and
-//  AUDynamicsProcessor (what aud clean uses) watch sample values and
+//  AUDynamicsProcessor (what audio clean uses) watch sample values and
 //  promise no ceiling — neither knows about the peak between two samples,
 //  which is the one a −1 dBTP delivery spec is about.
 //
